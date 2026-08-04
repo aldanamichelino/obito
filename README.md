@@ -2,6 +2,11 @@
 
 El zombie que vive en tu escritorio.
 
+<p align="center">
+  <img src="docs/rayo.png" width="49%" alt="Un rayo cae sobre la tumba de Óbito">
+  <img src="docs/salida.png" width="49%" alt="Óbito saliendo de la tierra">
+</p>
+
 ## Correr
 
 ```

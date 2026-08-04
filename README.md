@@ -1,6 +1,6 @@
 # Óbito 🧟
 
-El zombie que vive en tu escritorio.
+Un zombie de escritorio.
 
 <p align="center">
   <img src="docs/rayo.png" width="49%" alt="Un rayo cae sobre la tumba de Óbito">
